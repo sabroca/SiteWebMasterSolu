@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contato — Web Master Soluções</title>
+  <meta name="description" content="Fale com a Web Master Soluções — suporte e consultoria de TI em São Paulo e região.">
+  <link rel="icon" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="Logo">
+      <div>
+        <div class="title">Web Master <span style="color:#2bd4a4">Soluções</span></div>
+        <small class="subtitle">Consultoria de TI</small>
+      </div>
+    </a>
+    <button class="mobile-toggle" aria-label="Abrir menu">☰</button>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="planos.html">Planos</a></li>
+        <li><a class="btn" href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <h1 style="margin-top:0">Fale com a gente</h1>
+    <p class="lead">Atendimento de segunda a sexta, das 9h às 18h. Para emergências 24h, disponível no plano Pro Max.</p>
+
+    <div class="contact">
+      <form id="contact-form" class="card">
+        <div style="display:grid;gap:12px">
+          <input class="input" type="text" name="nome" placeholder="Seu nome *" required>
+          <input class="input" type="email" name="email" placeholder="Seu e-mail *" required>
+          <input class="input" type="tel" name="telefone" placeholder="Seu telefone">
+          <input class="input" type="text" id="plano" name="plano" placeholder="Plano de interesse (opcional)">
+          <textarea class="input" name="mensagem" placeholder="Como podemos ajudar? *" required></textarea>
+          <button class="btn primary" type="submit">Enviar mensagem</button>
+          <span id="form-msg" class="note"></span>
+        </div>
+      </form>
+
+      <div class="card">
+        <h2>Outros canais</h2>
+        <p><strong>E-mail:</strong> contato@webmastersolucoes.com.br</p>
+        <p><strong>Telefone:</strong> (11) 0000-0000</p>
+        <p><strong>Endereço:</strong> São Paulo e região</p>
+        <p class="note">Atendimentos fora do estado de SP: despesas de passagem e hospedagem são por conta do cliente.</p>
+        <div style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn" href="https://wa.me/5500000000000" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn" href="mailto:contato@webmastersolucoes.com.br">E-mail</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">© <span id="y"></span> Web Master Soluções</div>
+</footer>
+<script src="assets/js/main.js"></script>
+<script>
+  document.getElementById('y').textContent=new Date().getFullYear();
+  // prefill plano from querystring
+  const params = new URLSearchParams(location.search);
+  if(params.get('plano')){
+    const p = params.get('plano');
+    const input = document.getElementById('plano');
+    input.value = p.charAt(0).toUpperCase()+p.slice(1);
+  }
+</script>
+</body>
+</html>

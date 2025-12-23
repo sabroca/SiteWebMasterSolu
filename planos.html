@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planos — Web Master Soluções</title>
+  <meta name="description" content="Planos e pacotes de suporte e consultoria de TI: Básico, Pro e Pro Max.">
+  <link rel="icon" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="Logo">
+      <div>
+        <div class="title">Web Master <span style="color:#2bd4a4">Soluções</span></div>
+        <small class="subtitle">Consultoria de TI</small>
+      </div>
+    </a>
+    <button class="mobile-toggle" aria-label="Abrir menu">☰</button>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="planos.html">Planos</a></li>
+        <li><a class="btn" href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <h1 style="margin:0 0 8px">Planos</h1>
+    <p class="lead">Escolha o pacote ideal para a sua empresa. Todos incluem inventário e documentação básica.</p>
+
+    <div class="grid cards" style="margin-top:16px">
+      <div class="plan" id="basico">
+        <div class="name">Plano Básico</div>
+        <div class="price">R$ 149,99/mês</div>
+        <ul class="checks">
+          <li><span class="badge-ok">✓</span> Manutenção</li>
+          <li><span class="badge-no">×</span> Cabeamento</li>
+          <li><span class="badge-no">×</span> Suporte 24h</li>
+        </ul>
+        <div class="cta"><a class="btn primary" href="contato.html?plano=basico">Assinar</a></div>
+      </div>
+
+      <div class="plan" id="pro">
+        <div class="name">Plano Pro</div>
+        <div class="price">R$ 269,99/mês</div>
+        <ul class="checks">
+          <li><span class="badge-ok">✓</span> Manutenção</li>
+          <li><span class="badge-ok">✓</span> Cabeamento</li>
+          <li><span class="badge-no">×</span> Suporte 24h</li>
+        </ul>
+        <div class="cta"><a class="btn primary" href="contato.html?plano=pro">Assinar</a></div>
+      </div>
+
+      <div class="plan" id="promax">
+        <div class="name">Plano Pro Max</div>
+        <div class="price">R$ 429,99/mês</div>
+        <ul class="checks">
+          <li><span class="badge-ok">✓</span> Manutenção</li>
+          <li><span class="badge-ok">✓</span> Cabeamento</li>
+          <li><span class="badge-ok">✓</span> Suporte 24h</li>
+        </ul>
+        <div class="cta"><a class="btn primary" href="contato.html?plano=promax">Assinar</a></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:18px">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Recursos</th>
+            <th>Básico</th>
+            <th>Pro</th>
+            <th>Pro Max</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Manutenção</td><td>✓</td><td>✓</td><td>✓</td></tr>
+          <tr><td>Cabeamento</td><td>—</td><td>✓</td><td>✓</td></tr>
+          <tr><td>Suporte 24h</td><td>—</td><td>—</td><td>✓</td></tr>
+        </tbody>
+      </table>
+      <p class="note">* Visitas presenciais <strong>mensais</strong> em São Paulo e região. Fora do estado, custos de passagem e hospedagem por conta do cliente.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">© <span id="y"></span> Web Master Soluções</div>
+</footer>
+<script src="assets/js/main.js"></script>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
